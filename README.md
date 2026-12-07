@@ -27,9 +27,9 @@ rate before sending a request.
 | [`prompts/dark-fantasy.md`](prompts/dark-fantasy.md) | Dark fantasy | Author-reported N=1; no public clip |
 | [`prompts/push-in.md`](prompts/push-in.md) | Push-in camera move | Author-reported N=1; no public clip |
 
-The examples use `kling-video-o1`; the live catalog lists it for paid groups
-at this check, but catalog membership alone does not prove current route
-health. Replace the model only after checking its supported endpoint and your
+`kling-video-o1` is not on the rate card; the examples use it through a paid
+account group. Catalog membership alone does not prove current route health.
+Replace the model only after checking its supported endpoint and your
 account's eligibility.
 
 ## Check the current catalog before a paid test
